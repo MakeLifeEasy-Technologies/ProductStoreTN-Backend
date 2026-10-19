@@ -1,4 +1,6 @@
-# MakeLifeEasy Product Store — Python Handoff Pack
+# ProductStoreTN-Backend
+
+## MakeLifeEasy Product Store — Python Handoff Pack
 
 This directory contains the handoff requirements for implementing and deploying the Product Store Python API with PostgreSQL.
 
